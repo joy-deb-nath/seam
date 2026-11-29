@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seam: notes where tasks live</title>
+    <meta name="description" content="Seam is a fast, local notes app for Windows where tasks are lines inside your notes. Today, Tasks and the board are views of what you wrote." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:title" content="Seam: notes where tasks live" />
+    <meta property="og:description" content="Write it down. It's already a task. A fast, local notes app for Windows." />
+    <meta property="og:image" content="/img/og.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="Seam home">
+        <img src="/img/icon-256.png" alt="" width="28" height="28" />
+        <span>Seam</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#idea">The idea</a>
+        <a href="#principles">Principles</a>
+        <a href="#download" class="nav-cta">Download</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img class="hero-icon" src="/img/icon-256.png" alt="Seam app icon" width="96" height="96" />
+        <h1>Write it down.<br />It's already a task.</h1>
+        <p class="lede">
+          Seam is a notes app where tasks live inside your notes. Type a to-do in the meeting note where it came
+          up, give it a date, and it shows up in Today, in Tasks and on the board. Tick it off anywhere and the note
+          knows.
+        </p>
+        <div class="downloads">
+          <a class="btn btn-primary" href="https://github.com/joy-deb-nath/seam/releases/download/v0.1.0/Seam_0.1.0_x64-setup.exe">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+            Download for Windows
+          </a>
+          <span class="btn btn-soon" aria-disabled="true">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C6.9 7.3 5.4 8.2 4.6 9.7c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.1.8c1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7 0 0-2.8-1-2.8-4zM14.1 5.5c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>
+            macOS: coming soon
+          </span>
+        </div>
+        <p class="meta">Free · Windows 10 and 11, 64-bit · Version 0.1.0 · 2.4 MB · No account needed</p>
+      </section>
+
+      <figure class="shot shot-hero">
+        <picture>
+          <source srcset="/img/note-dark.webp" media="(prefers-color-scheme: dark)" />
+          <img src="/img/note-light.webp" width="2400" height="1520" alt="Seam showing a design review note. Its follow-up tasks sit in the note with due-date chips: Today, Tomorrow, Tue." />
+        </picture>
+      </figure>
+
+      <section class="section" id="idea">
+        <p class="eyebrow">The idea</p>
+        <h2>One home for every thought</h2>
+        <div class="two-col">
+          <div class="prose">
+            <p>
+              Most people keep two apps: one for notes, one for to-dos. A task starts in a meeting note, gets copied
+              into the to-do app, and loses the context that made it make sense.
+            </p>
+            <p>
+              In Seam a task is just a line in a note, with a round checkbox and a date. Today, Tasks and the board
+              don't store anything of their own. They read the lines from your notes. Click a task in any of them and
+              you land on that line, in the note where you wrote it.
+            </p>
+          </div>
+          <div class="diagram" role="img" aria-label="One note with three task lines feeds three views: Today, Tasks and Board.">
+            <div class="d-note">
+              <div class="d-title">Design review</div>
+              <div class="d-line"><span class="d-dot"></span>Send flows to Maya<span class="d-chip">Today</span></div>
+              <div class="d-line"><span class="d-dot is-doing"></span>Book sessions<span class="d-chip d-chip-plain">Tue</span></div>
+              <div class="d-line"><span class="d-dot"></span>Write up decisions<span class="d-chip d-chip-plain">Tomorrow</span></div>
+            </div>
+            <div class="d-arrow" aria-hidden="true">
+              <svg viewBox="0 0 60 120" preserveAspectRatio="none"><path d="M2 60 C 30 60, 30 14, 58 14 M2 60 L58 60 M2 60 C 30 60, 30 106, 58 106" /></svg>
+            </div>
+            <div class="d-views">
+              <div class="d-view"><strong>Today</strong><span>due today or overdue</span></div>
+              <div class="d-view"><strong>Tasks</strong><span>everything open, by date</span></div>
+              <div class="d-view"><strong>Board</strong><span>drag a card, the line changes</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-tight">
+        <div class="pair">
+          <figure class="shot">
+            <picture>
+              <source srcset="/img/tasks-dark.webp" media="(prefers-color-scheme: dark)" />
+              <img src="/img/tasks-light.webp" width="2400" height="1520" loading="lazy" alt="The Tasks view: open tasks grouped into Overdue, Today and Upcoming, each showing the note it came from." />
+            </picture>
+            <figcaption><strong>Tasks</strong> lists every open task by date, with the note it lives in.</figcaption>
+          </figure>
+          <figure class="shot">
+            <picture>
+              <source srcset="/img/board-dark.webp" media="(prefers-color-scheme: dark)" />
+              <img src="/img/board-light.webp" width="2400" height="1520" loading="lazy" alt="The board: To do, Doing and Done columns of task cards." />
+            </picture>
+            <figcaption><strong>The board</strong> edits the note when you drag a card: status, date, or which note it's in.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="principles">
+        <p class="eyebrow">How I think about tools</p>
+        <h2>Five decisions behind Seam</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>A task has a date. A checklist doesn't.</h3>
+            <p>
+              A packing list isn't a commitment, so Seam has two kinds of checkbox. Round ones are tasks and always have
+              a due date, today unless you pick another with <kbd>@</kbd>. Square ones are plain checklists and never
+              show up in your task views. There's no undated pile for things to rot in.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Nothing you write gets lost</h3>
+            <p>
+              Seam keeps earlier versions of every note: every ten minutes while you type, when you leave a note, and
+              before a big deletion. Restoring one saves the current text first, so even a restore can be undone.
+              Deleted notes wait 30 days in Recently Deleted.
+            </p>
+          </article>
+          <article class="card">
+            <h3>No ceremony</h3>
+            <p>
+              The title is optional. Notes save as you type. A note you leave blank quietly disappears.
+              <kbd>Ctrl</kbd>+<kbd>T</kbd> and "call mom tomorrow" files a task due tomorrow in your Inbox, without
+              opening anything.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Fast because it's local</h3>
+            <p>
+              Your notes live in a database on your own computer. Search finds words as you type, prefixes included,
+              and nothing waits on a network. No account, no cloud, works offline.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Keyboard first, mouse friendly</h3>
+            <p>
+              <kbd>Ctrl</kbd>+<kbd>1</kbd>, <kbd>2</kbd> and <kbd>3</kbd> jump between All Notes, Tasks and Today.
+              Arrow keys move through lists, <kbd>Space</kbd> ticks off a task. Shortcuts follow the physical keys, so
+              they work on any keyboard layout. Everything is also a click or a drag away.
+            </p>
+          </article>
+          <article class="card card-quiet">
+            <h3>What I left out on purpose</h3>
+            <ul>
+              <li>Priority flags. The date and the Doing state already say what matters now.</li>
+              <li>Projects and areas. Folders and tags are enough structure for one person.</li>
+              <li>Undated tasks. If it has no date, it's a checklist item or a note.</li>
+              <li>A separate task database to keep in sync with your notes.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-tight under">
+        <p class="eyebrow">Under the hood</p>
+        <p class="prose">
+          Built with Tauri 2 and Rust, React and TypeScript, the TipTap editor, and SQLite with full-text search.
+          The whole installer is 2.4 MB.
+        </p>
+      </section>
+
+      <section class="section download" id="download">
+        <h2>Try Seam</h2>
+        <p class="lede">Free for Windows 10 and 11. A Mac version is on the way.</p>
+        <div class="downloads">
+          <a class="btn btn-primary" href="https://github.com/joy-deb-nath/seam/releases/download/v0.1.0/Seam_0.1.0_x64-setup.exe">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+            Download for Windows
+          </a>
+          <span class="btn btn-soon" aria-disabled="true">macOS: coming soon</span>
+        </div>
+        <div class="note-box">
+          <p>
+            <strong>Windows may say "Windows protected your PC".</strong> Seam isn't code-signed yet, so SmartScreen
+            doesn't recognise it. Click <em>More info</em>, then <em>Run anyway</em>.
+          </p>
+          <p class="small">
+            Version 0.1.0 · <a href="https://github.com/joy-deb-nath/seam/releases">All releases</a> · SHA-256
+            <code>4b9a1f362622514e95410c596f5bf2421be0d78f954eb28bd4f2f75386a0424b</code>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Designed and built by Joy Deb Nath.</p>
+    </footer>
+  </body>
+</html>
