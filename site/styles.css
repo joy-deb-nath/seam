@@ -9,8 +9,9 @@
   --accent-strong: #1559c4;
   --accent-soft: #e4eefc;
   --shadow: 0 1px 2px rgb(16 24 40 / 6%), 0 24px 48px -16px rgb(16 24 40 / 18%);
-  --font: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
-  --font-display: "Segoe UI Variable Display", "Segoe UI", -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+  /* Geist for text and UI; Instrument Serif for headings. Both from Bunny Fonts (index.html). */
+  --font: "Geist", "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-display: "Instrument Serif", "Iowan Old Style", Georgia, "Times New Roman", serif;
   --radius: 14px;
   color-scheme: light dark;
 }
@@ -43,6 +44,7 @@ body {
   background: var(--bg);
   color: var(--text);
   font: 17px/1.6 var(--font);
+  letter-spacing: -0.005em;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -60,7 +62,8 @@ h1,
 h2,
 h3 {
   font-family: var(--font-display);
-  line-height: 1.15;
+  font-weight: 400;
+  line-height: 1.05;
   margin: 0;
   letter-spacing: -0.01em;
 }
@@ -101,7 +104,7 @@ code {
   gap: 10px;
   color: var(--text);
   text-decoration: none;
-  font: 650 18px var(--font-display);
+  font: 400 25px/1 var(--font-display);
 }
 
 .nav nav {
@@ -145,8 +148,13 @@ main {
 }
 
 .hero h1 {
-  font-size: clamp(40px, 6.4vw, 68px);
-  font-weight: 700;
+  font-size: clamp(50px, 8.4vw, 92px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.hero h1 em {
+  color: var(--accent);
 }
 
 .lede {
@@ -170,7 +178,7 @@ main {
   gap: 10px;
   padding: 13px 22px;
   border-radius: 12px;
-  font: 600 16px var(--font);
+  font: 500 16px var(--font);
   text-decoration: none;
 }
 
@@ -244,13 +252,13 @@ main {
 .eyebrow {
   margin: 0 0 10px;
   color: var(--accent);
-  font-weight: 600;
+  font-weight: 500;
   font-size: 15px;
 }
 
 .section h2 {
-  font-size: clamp(30px, 4vw, 42px);
-  font-weight: 700;
+  font-size: clamp(38px, 5vw, 56px);
+  letter-spacing: -0.015em;
   margin-bottom: 28px;
 }
 
@@ -295,7 +303,7 @@ main {
 }
 
 .d-title {
-  font: 650 16px var(--font-display);
+  font: 400 21px/1.1 var(--font-display);
   margin-bottom: 8px;
 }
 
@@ -382,8 +390,8 @@ main {
 }
 
 .card h3 {
-  font-size: 20px;
-  font-weight: 650;
+  font-size: 27px;
+  line-height: 1.1;
   margin-bottom: 12px;
 }
 
