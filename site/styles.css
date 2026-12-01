@@ -198,10 +198,37 @@ main {
   }
 }
 
-.btn-soon {
+/* Both download buttons start quiet; the visitor's system (html[data-os]) gets
+   the filled one, first in line. */
+.btn[data-os] {
   border: 1px solid var(--line);
-  color: var(--muted);
-  cursor: default;
+  color: var(--text);
+  background: var(--card);
+}
+
+.btn[data-os]:hover {
+  border-color: var(--muted);
+}
+
+html[data-os="win"] .btn[data-os="win"],
+html[data-os="mac"] .btn[data-os="mac"] {
+  order: -1;
+  border-color: transparent;
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 6px 16px -6px rgb(26 111 224 / 60%);
+}
+
+html[data-os="win"] .btn[data-os="win"]:hover,
+html[data-os="mac"] .btn[data-os="mac"]:hover {
+  background: var(--accent-strong);
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-os="win"] .btn[data-os="win"],
+  html[data-os="mac"] .btn[data-os="mac"] {
+    color: #06213f;
+  }
 }
 
 .meta {
@@ -443,6 +470,10 @@ main {
 
 .note-box p {
   margin: 0;
+}
+
+.note-box p + p {
+  margin-top: 12px;
 }
 
 .note-box .small {

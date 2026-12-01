@@ -1,11 +1,11 @@
 # Seam
 
-A fast, local notes app for Windows where tasks are lines inside your notes. Today, Tasks and the board are views of what you wrote, so a to-do never leaves the note it came from.
+A fast, local notes app for Windows and Mac where tasks are lines inside your notes. Today, Tasks and the board are views of what you wrote, so a to-do never leaves the note it came from.
 
 **Website:** the landing page lives in [`site/`](site/) and is deployed on Vercel.
-**Download:** [latest release](https://github.com/joy-deb-nath/seam/releases/latest) (Windows 10 and 11, 64-bit). macOS is coming soon.
+**Download:** [latest release](https://github.com/joy-deb-nath/seam/releases/latest): Windows 10 and 11 (64-bit), and macOS 11 or later (one .dmg for Apple silicon and Intel).
 
-The installer isn't code-signed yet, so Windows SmartScreen may warn on first run: click **More info**, then **Run anyway**.
+Neither build is signed by Microsoft or notarized by Apple yet. On Windows, SmartScreen may warn on first run: click **More info**, then **Run anyway**. On a Mac, the first open is blocked: go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
 ## This repo
 
